@@ -220,7 +220,7 @@ body {
 }
 
 .todo-empty {
-  color: var(--muted);
+  color: var(--text);
   padding: 14px 6px;
   border: 1px dashed rgba(100, 116, 139, 0.35);
   border-radius: 14px;
