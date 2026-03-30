@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="todo-container">
+      <div class="header">
+        <h1>
+          <span class="app-icon" aria-hidden="true">✅</span>
+          My To-Do List
+        </h1>
+        <div class="subrow">
+          <p class="subtitle">Fast, simple, and saved in your browser.</p>
+          <div class="pill" id="task-count" aria-live="polite">0 items</div>
+        </div>
+      </div>
+
+      <div class="input-section">
+        <input type="text" id="todo-input" placeholder="Add a new task..." />
+        <button id="add-btn" type="button">Add</button>
+        <button
+          id="clear-completed"
+          type="button"
+          class="secondary-btn"
+          disabled
+        >
+          Clear completed
+        </button>
+      </div>
+
+      <div class="meta-row" aria-live="polite">
+        <div class="meta-pill"><span id="remaining">0 remaining</span></div>
+        <div class="meta-pill"><span id="completed">0 completed</span></div>
+      </div>
+
+      <ul id="todo-list"></ul>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
